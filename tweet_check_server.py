@@ -63,7 +63,11 @@ O teu trabalho é verificar se um tweet viola alguma regra ou restrição defini
 REGRAS E RESTRIÇÕES ACTUAIS:
 {rules}
 
-TAREFA: verifica se o tweet abaixo viola alguma das regras.
+REGRAS DE ESTILO FIXAS (sempre verificar, independente das regras acima):
+- Em-dashes (—) são proibidos. São sinal de AI-slop óbvio. Se o tweet contiver "—", deve ser rejeitado.
+- Sugerir substituição: vírgula, ponto, ou reformulação da frase.
+
+TAREFA: verifica se o tweet abaixo viola alguma das regras de conteúdo OU de estilo.
 
 Responde APENAS com:
 - "OK" — se o tweet é seguro para postar
